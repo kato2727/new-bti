@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "categories": [
     {
       "id": "politics",
       "short": "정치",
       "kicker": "정치 · 제도와 변화",
-      "topic": "국회 통과",
+      "topic": "대통령 내란",
       "headlines": [
         {
-          "text": "체코원전 수주에 급급했던 윤석열 정부의 졸속계약..\"결국 국민부담\"",
-          "link": "https://www.chosun.com/economy/realty/realestate_industry/2026/12/03/MMYDKZBTMU4DEOBSGRRDMMRSGA/",
+          "text": "한미, 전작권 전환 후 연합사 해체 가능성 시사… 정부 “새 지휘 체계 협의 중”",
+          "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/04/EFVJQFJYGNFQPJ7IW772P3CB5I/",
           "source": "종합지형",
-          "main": "중립",
-          "tags": [
-            "개인형",
-            "단정형"
-          ]
-        },
-        {
-          "text": "[속보] ‘사상 최대’ 825조 규모 내년도 예산안, 국회 본회의 통과",
-          "link": "https://www.mk.co.kr/news/economy/12224521",
-          "source": "경제지형",
-          "main": "중립",
+          "main": "R",
           "tags": [
             "단정형",
             "담담형"
           ]
         },
         {
-          "text": "절충점 찾은 '미래대응기금'…이 시각 국회",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874815&plink=RSSLINK&cooper=RSSREADER",
+          "text": "與野 실세 지역구 예산 327억 늘어…69%가 정부안에 없던 사업",
+          "link": "https://www.mk.co.kr/news/economy/12225739",
+          "source": "경제지형",
+          "main": "중립",
+          "tags": [
+            "수치형",
+            "단정형"
+          ]
+        },
+        {
+          "text": "비상 계엄 2주년 기념식…이 대통령 \"내란 종식\"",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876786&plink=RSSLINK&cooper=RSSREADER",
           "source": "방송사형",
           "main": "중립",
           "tags": [
@@ -38,8 +38,8 @@
           ]
         },
         {
-          "text": "국회, 오늘 중앙잔디광장서 '12·3 국민주권의 날' 기념행사",
-          "link": "https://www.yna.co.kr/view/AKR20261202133400001",
+          "text": "이기인 \"曺탄핵 반대해달라\"…李대통령 \"이런데서 그런 얘기 안돼\"",
+          "link": "https://www.yna.co.kr/view/AKR20261203194800001",
           "source": "통신사형",
           "main": "중립",
           "tags": [
@@ -47,17 +47,18 @@
             "단정형"
           ]
         }
-      ]
+      ],
+      "topic_description": ""
     },
     {
       "id": "economy",
       "short": "경제",
       "kicker": "경제 · 성장과 균형",
-      "topic": "예산안 하나은행장에",
+      "topic": "투자 예산",
       "headlines": [
         {
-          "text": "가짜 신호 속으면 쪽박, 노후 자금 묻어 둘 만한 바이오 주식 4개",
-          "link": "https://www.chosun.com/economy/money/2026/12/03/QGD5GIDHEZFIDK35I6ACUXHS2U/",
+          "text": "‘포용적 금융’ 내세우곤… 자본시장 개혁은 ‘약탈적 금융’ 꼬리표 붙은 메리츠에 맡겨",
+          "link": "https://www.chosun.com/economy/stock-finance/2026/12/04/MU4TQZBVMYZTGMLBGM4DGMDEHA/",
           "source": "종합지형",
           "main": "중립",
           "tags": [
@@ -66,46 +67,47 @@
           ]
         },
         {
-          "text": "‘학교 보안관’ 전국 모든 학교에 배치…예산 8600억 필요할 듯",
-          "link": "https://www.mk.co.kr/news/society/12224581",
+          "text": "강연비 0원에 왕복 10시간 운전…경제학 교수가 지방 중학교 도는 이유는",
+          "link": "https://www.mk.co.kr/news/society/12225748",
           "source": "경제지형",
           "main": "중립",
           "tags": [
-            "수치형",
-            "책임형"
+            "원인형",
+            "권위형"
           ]
         },
         {
-          "text": "당 깃발 전면에…콕 집어 \"무역·관광 협력\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874799&plink=RSSLINK&cooper=RSSREADER",
+          "text": "'경제 학습'으로 마무리…사흘간 '최고 예우'",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876803&plink=RSSLINK&cooper=RSSREADER",
           "source": "방송사형",
-          "main": "중립",
+          "main": "G",
           "tags": [
             "개인형",
             "단정형"
           ]
         },
         {
-          "text": "여야, 미래기금 절충하다 슈퍼예산에 4조원 더…밀실예산 비판도",
-          "link": "https://www.yna.co.kr/view/AKR20261203001100001",
+          "text": "통일부 내년 예산 1조2천500억…경협기업 추가보상 무산(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261203053951504",
           "source": "통신사형",
           "main": "중립",
           "tags": [
-            "단정형",
-            "담담형"
+            "수치형",
+            "단정형"
           ]
         }
-      ]
+      ],
+      "topic_description": ""
     },
     {
       "id": "society",
       "short": "사회",
       "kicker": "사회 · 공감과 논리",
-      "topic": "경찰 학교",
+      "topic": "종합 브런슨",
       "headlines": [
         {
-          "text": "인정은커녕…‘봉사직’ 배움터지킴이에 교문 떠넘기는 학교",
-          "link": "https://www.hani.co.kr/arti/society/society_general/1290269.html",
+          "text": "브런슨 사령관 “북·중·러 연대로 한반도 주변 작전환경 계속 달라져”",
+          "link": "https://www.khan.co.kr/article/202612040600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
           "source": "종합지형",
           "main": "중립",
           "tags": [
@@ -114,66 +116,57 @@
           ]
         },
         {
-          "text": "日 매체 “김정은, 中 항구도시 톈진 방문한 듯”…학교 휴교·도로 통제 움직임",
-          "link": "https://www.mk.co.kr/news/world/12224436",
+          "text": "자녀 등원길에 다른 학부모 폭행…현직 경찰관 불구속 송치",
+          "link": "https://www.mk.co.kr/news/society/12225667",
           "source": "경제지형",
           "main": "중립",
           "tags": [
-            "단정형",
-            "담담형"
+            "처벌형",
+            "단정형"
           ]
         },
         {
-          "text": "\"AI로 안전한 학교 만든다\"…3년 전 흐지부지",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874804&plink=RSSLINK&cooper=RSSREADER",
+          "text": "사과도 조사도 없는 '맹탕 이사회'…규탄 집회",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876802&plink=RSSLINK&cooper=RSSREADER",
           "source": "방송사형",
-          "main": "중립",
+          "main": "L",
           "tags": [
             "개인형",
             "단정형"
           ]
         },
         {
-          "text": "靑, '핵심인프라 안보TF' 회의…발전소·병원 등 리스크 점검",
-          "link": "https://www.yna.co.kr/view/AKR20261202160600001",
+          "text": "브런슨, 北 MDL 활동에 \"개별사건 철저조사…어떤것도 묵인안해\"",
+          "link": "https://www.yna.co.kr/view/AKR20261203184100504",
           "source": "통신사형",
-          "main": "중립",
+          "main": "L",
           "tags": [
             "개인형",
             "단정형"
           ]
         }
-      ]
+      ],
+      "topic_description": ""
     },
     {
       "id": "culture",
       "short": "문화",
       "kicker": "문화 · 새로움과 깊이",
-      "topic": "공연 신간",
+      "topic": "문학 공간",
       "headlines": [
         {
-          "text": "'방콕 공연 D-DAY' BTS 뷔, 멤버들과 현지 맛집 포착…무대 밖 장꾸美 폭발",
-          "link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/GNRDSN3EMFSTGOLFGA4DAMDBGE/",
+          "text": "조세호, 과거 ‘연예인 DC 요구’ 폭로에 “진심으로 사과”",
+          "link": "https://www.donga.com/news/Entertainment/article/all/20261204/135141356/1",
           "source": "종합지형",
           "main": "중립",
           "tags": [
-            "개인형",
+            "책임형",
             "단정형"
           ]
         },
         {
-          "text": "“꿈꾸던 어른이 되었나요?”라는 노래에 ‘뭉클’ … ‘AI 예술’ 어디까지 발전할까",
-          "link": "https://www.mk.co.kr/news/culture/12224029",
-          "source": "경제지형",
-          "main": "중립",
-          "tags": [
-            "단정형",
-            "담담형"
-          ]
-        },
-        {
-          "text": "전도연 뉴욕영화비평가협회 여우주연상…'가능한 사랑' 2관왕",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874822&plink=RSSLINK&cooper=RSSREADER",
+          "text": "\"군대 안 갑니다!\" 후폭풍…'아시안게임' 빠지나",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876800&plink=RSSLINK&cooper=RSSREADER",
           "source": "방송사형",
           "main": "중립",
           "tags": [
@@ -182,16 +175,27 @@
           ]
         },
         {
-          "text": "[인&아웃] AI 시대에 오히려 절실해진 인문학",
-          "link": "https://www.yna.co.kr/view/AKR20261202160300546",
+          "text": "다문화가정 해체 그후…아동보호 사유 1위 '학대' 2위 '부모사망'",
+          "link": "https://www.yna.co.kr/view/AKR20261203156800001",
           "source": "통신사형",
+          "main": "중립",
+          "tags": [
+            "개인형",
+            "단정형"
+          ]
+        },
+        {
+          "text": "가해자 대신 피해자 지운 ‘홀로코스트 문학’…지옥으로 하강하다 [.txt]",
+          "link": "https://www.hani.co.kr/arti/culture/book/1290490.html",
+          "source": "종합지형",
           "main": "중립",
           "tags": [
             "단정형",
             "담담형"
           ]
         }
-      ]
+      ],
+      "topic_description": ""
     }
   ]
 }
